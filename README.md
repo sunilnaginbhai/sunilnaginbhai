@@ -12,6 +12,7 @@ I’m a Computer Engineering student at Government Engineering College, Modasa. 
 | [KYRIX](https://github.com/sunilnaginbhai/KYRIX) | Turns study materials and available time into a weekly plan. Students can also build a schedule without an AI provider. | [Study flow test](https://github.com/sunilnaginbhai/KYRIX/blob/main/tests/study-flow.cjs) |
 | [SignalForge AI](https://github.com/sunilnaginbhai/SignalForge-AI) | Checks research claims against source passages and limits historical analysis to a chosen date. | [Citation checks](https://github.com/sunilnaginbhai/SignalForge-AI/blob/main/server/src/citations/citations.ts) |
 | [Zevyq](https://github.com/sunilnaginbhai/Zevyq) | Organizes AI conversations by project and streams replies as they arrive. | [Conversation tests](https://github.com/sunilnaginbhai/Zevyq/blob/main/backend/test/conversation.test.js) |
+| [Puls AI CLI](https://github.com/sunilnaginbhai/puls-Ai-Agent-CLI-) | A local-first coding assistant with a LangGraph agent, streamed terminal responses, multi-provider support, and approval-based workspace file changes. | [Permission tests](https://github.com/sunilnaginbhai/puls-Ai-Agent-CLI-/blob/main/tests/unit/permission-prompt.test.js) |
 
 ## How KYRIX handles partial responses
 
