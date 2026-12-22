@@ -19,10 +19,3 @@ I regularly practice data structures, algorithms, and competitive programming wh
 
 Software Engineering · System Design · Data Structures & Algorithms · Generative AI · DevOps
 
-## Featured Project
-
-**SignalForge AI**
-
-An AI-powered financial research platform integrating multi-agent reasoning, data analysis, evidence scoring, and risk assessment.
-
-[Source Code](https://github.com/sunilnaginbhai/SignalForge-AI) · [Live Demo](https://signalforge-ai-sunil.onrender.com/)
